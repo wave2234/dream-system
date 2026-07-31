@@ -1,0 +1,26 @@
+{
+  "base_probability": 0.50,
+  "high_emotion_bonus": 0.15,
+  "high_emotion_threshold": 6.0,
+  "probability_cap": 0.65,
+
+  "material_minimum": 5,
+  "residue_window_hours": 72,
+  "residue_limit": 8,
+  "cooldown_hours": 72,
+
+  "association_low": 0.30,
+  "association_high": 0.55,
+  "association_limit": 2,
+  "association_pool": 300,
+
+  "knot_window_hours": 168,
+  "knot_threshold": 8.0,
+
+  "snippet_chars": 140,
+  "temperature": 0.95,
+  "trace_ttl_seconds": 86400,
+
+  "_trigger_note": "触发端保持哑的：定时器只按时敲门，不掷骰、不判断。窗口示例 02:00-09:00 内随机一刻，每天一次。",
+  "_force_note": "手动测试可加 force 开关，但用完必须清掉，并把这次烧掉的素材降温标记回滚。"
+}
