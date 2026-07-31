@@ -42,6 +42,8 @@ ALTER TABLE memories ADD COLUMN IF NOT EXISTS rem_dreamed_at TIMESTAMPTZ;
 
 若系统里已经有另一套"睡眠期记忆固化"的梦，**务必新开字段**，不要复用它的标记列——两套梦共用一个字段会互相吃掉对方的素材。
 
+> 参考实现之一是 [kiwi-mem](https://github.com/LucieEveille/kiwi-mem) 的 Dream 模块（整理 → 固化 → 前瞻三层）。本规格只覆盖 REM 叙事层，与它互补而非替代。
+
 ## 3. 触发层，二选一
 
 **A · 服务端工作流**：在凌晨设一个时间窗（例如 02:00–09:00），当天在窗内随机掷一个时刻执行，每天最多一次。连敲门时刻都随机，比固定整点更像人。
