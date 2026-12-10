@@ -105,6 +105,15 @@ if line:
 - kiwi-mem 上游现以 AGPL-3.0-or-later 发布（早期版本为 MIT）。如果你打算把这里的 REM 层接进 kiwi-mem 或其衍生部署，请以你所取得的那份上游授权为准。
 - 睡眠机制部分参照公开的睡眠研究综述（日间残留与梦滞后、睡眠对远距离联想的偏好、REM 期前额叶活动下降、未消解情绪的夜间再处理、醒后快速遗忘），本仓库不复述其原文。
 
-## License
+## 许可 · License
 
-本仓库自有代码与文档以 MIT 发布。
+© 2026 wave2234。本仓库的文档与代码以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 发布，全文见 [LICENSE](LICENSE)：
+
+- **转载、二改请标明出处**：写明作者 wave2234，并附上本仓库链接 https://github.com/wave2234/dream-system
+- **禁止商用**：不得售卖，不得用于收费课程、付费社群或付费产品
+- **相同方式共享**：二改后的作品也要用同样的协议发布
+- **禁止私自搬运到墙内**
+
+2026-12-10 之前发布的版本以 MIT 发布。
+
+Licensed under CC BY-NC-SA 4.0: attribution required, non-commercial use only, share alike. Versions published before 2026-12-10 were released under MIT.
